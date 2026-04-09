@@ -1,0 +1,13 @@
+torch>=2.0
+transformers>=4.35
+datasets
+scikit-learn
+numpy
+pandas
+matplotlib
+seaborn
+tqdm
+nltk
+gensim
+sentence-transformers
+faiss-cpu
